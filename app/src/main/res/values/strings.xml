@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">FirstActivity</string>
+    <string name="valBtnSnd"> Send </string>
+    <string name="valbtnBack"> Back </string>
+</resources>
